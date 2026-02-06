@@ -5,6 +5,7 @@ function login() {
     alert("Please enter your name");
   } else {
     document.getElementById("message").innerText =
-      "Hey " + name + ", Welcome 👋";
+      "Hey " + name + ", Welcome 👋 to Royal Park" ;
+      
   }
 }
